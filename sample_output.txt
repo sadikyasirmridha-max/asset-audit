@@ -1,0 +1,9 @@
+ASSET AUDIT v0.1
+Folder: sample_assets
+Files: 5
+Models: 2
+Textures: 2
+Other files: 1
+Total size: 576 bytes
+Largest file: cube_backup.obj
+Largest file size: 195 bytes
